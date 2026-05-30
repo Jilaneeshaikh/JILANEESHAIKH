@@ -41,7 +41,7 @@ export default function Contact() {
             <FaEnvelope className="text-4xl text-cyan-400 mx-auto mb-4" />
             <h3 className="text-xl font-bold mb-2">Email</h3>
             <p className="text-gray-300">
-              yourmail@gmail.com
+              jilanee@yahoo.com
             </p>
           </a>
 
