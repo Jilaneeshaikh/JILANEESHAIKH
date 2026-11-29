@@ -1,0 +1,2 @@
+.home-page{padding-bottom:75px}.home-hero{min-height:650px;padding-top:45px;padding-bottom:70px}.home-hero .hero-copy{max-width:650px}.home-hero h2{max-width:600px}.home-shortcuts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:10px 0 55px}.home-shortcuts .page-card{transition:transform .2s,border-color .2s}.home-shortcuts .page-card:hover{transform:translateY(-4px);border-color:rgba(103,214,184,.35)}
+@media(max-width:700px){.home-hero{min-height:unset}.home-shortcuts{grid-template-columns:1fr}}

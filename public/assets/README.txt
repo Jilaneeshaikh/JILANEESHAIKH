@@ -1,2 +1,4 @@
-Place public portfolio images, public certificate PDFs and other assets in this folder.
-Only publish documents and images that you have permission to share publicly.
+Optional personal assets:
+- Add your profile photo as public/assets/profile.jpg (a simple square or portrait image works well).
+- Add your resume as public/resume.pdf.
+These files are optional; missing assets do not block the site build.

@@ -4,6 +4,6 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
   // Relative asset paths work on GitHub project Pages, Cloudflare Pages and Netlify.
-  base: './',
+  base: '/',
   plugins: [react(), tailwindcss()],
 })

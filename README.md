@@ -1,54 +1,31 @@
-# Jilanee Shaikh — Portfolio
+# Jilanee Shaikh — Modular Portfolio
 
-A responsive, static portfolio built with React, TypeScript, Vite, Tailwind CSS 4, Framer Motion and Lucide icons. No backend or admin dashboard is required.
+A multi-page React + TypeScript portfolio designed so each page can be maintained independently.
 
-## Run locally
+## Local development
 
-```bash
-npm install
-npm run dev
-```
+- Install dependencies with `npm ci`
+- Start development server with `npm run dev`
+- Build production files with `npm run build`
 
-## Production build
+## Cloudflare Pages
 
-```bash
-npm run build
-npm run preview
-```
+- Build command: `npm run build`
+- Build output directory: `dist`
+- Production branch: `main`
+- `public/_redirects` provides SPA route fallback for individual page URLs.
 
-The production website is generated in `dist/`.
+## Edit content without editing page components
 
-## Update portfolio content
+- Profile, email, phone, WhatsApp, profile image, resume, GitHub, LinkedIn, Medium and Kaggle: `src/config/site.ts`
+- Projects and per-project external URLs: `src/features/projects/data/projects.data.ts`
+- Profile story: `src/pages/profile/profile.data.ts`
+- Skills: `src/pages/skills/skills.data.ts`
+- Experience and education: `src/pages/experience/experience.data.ts`
+- Certifications: `src/pages/certifications/certifications.data.ts`
+- Medium articles and Kaggle notebooks/datasets: `src/pages/writing/writing.data.ts`
+- Contact method display logic: `src/pages/contact/contact.data.ts`
 
-Edit `src/data/portfolio.ts`:
+Add your profile image at `public/assets/profile.jpg` and resume at `public/resume.pdf`. These are optional.
 
-- `projects`: project title, category, description, technologies, status and published URLs.
-- `academicWork`: assignments, labs and coursework.
-- `skills`: skill groups and technologies.
-- `profile`: display name, introduction and public contact/profile links.
-
-Only add GitHub, demo, documentation and certificate URLs once they are published and verified. Cards without URLs intentionally show that the repository link still needs to be added.
-
-## Add your resume
-
-Place your current PDF at `public/resume.pdf`. The resume buttons link to `/resume.pdf`. Do not commit a draft or outdated resume.
-
-## Add certificates and evidence
-
-Place public certificate PDFs or screenshots in `public/assets/`, then add their metadata and links to the credentials section in `src/App.tsx` or move them into `src/data/portfolio.ts` as the collection grows. Check that each document is intended for public sharing.
-
-## Hosting compatibility
-
-The Vite build uses `base: './'` so generated assets resolve from the current site path. This supports a GitHub Pages project URL as well as root deployments on Cloudflare Pages and Netlify, without maintaining separate build configurations.
-
-A GitHub Actions workflow is included at `.github/workflows/deploy.yml`. In GitHub, open **Settings → Pages → Build and deployment → Source** and select **GitHub Actions** (not Deploy from a branch). Push to `main` to build the Vite app and deploy the generated `dist/` folder.
-
-For Cloudflare Pages or Netlify, configure the build command as `npm run build` and the output directory as `dist`.
-
-## Deployment checklist
-
-1. Confirm the public resume and links are current.
-2. Run `npm run build` and `npm run lint`.
-3. Commit and push to `main`.
-4. Confirm the hosting provider builds the `dist` directory successfully.
-5. Test the published URL on mobile and desktop.
+See `PROJECT-ARCHITECTURE.md` for the module map and future content templates.
