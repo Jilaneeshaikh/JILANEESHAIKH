@@ -1,73 +1,54 @@
-# React + TypeScript + Vite
+# Jilanee Shaikh — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive, static portfolio built with React, TypeScript, Vite, Tailwind CSS 4, Framer Motion and Lucide icons. No backend or admin dashboard is required.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Production build
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run build
+npm run preview
 ```
+
+The production website is generated in `dist/`.
+
+## Update portfolio content
+
+Edit `src/data/portfolio.ts`:
+
+- `projects`: project title, category, description, technologies, status and published URLs.
+- `academicWork`: assignments, labs and coursework.
+- `skills`: skill groups and technologies.
+- `profile`: display name, introduction and public contact/profile links.
+
+Only add GitHub, demo, documentation and certificate URLs once they are published and verified. Cards without URLs intentionally show that the repository link still needs to be added.
+
+## Add your resume
+
+Place your current PDF at `public/resume.pdf`. The resume buttons link to `/resume.pdf`. Do not commit a draft or outdated resume.
+
+## Add certificates and evidence
+
+Place public certificate PDFs or screenshots in `public/assets/`, then add their metadata and links to the credentials section in `src/App.tsx` or move them into `src/data/portfolio.ts` as the collection grows. Check that each document is intended for public sharing.
+
+## Hosting compatibility
+
+The Vite build uses `base: './'` so generated assets resolve from the current site path. This supports a GitHub Pages project URL as well as root deployments on Cloudflare Pages and Netlify, without maintaining separate build configurations.
+
+A GitHub Actions workflow is included at `.github/workflows/deploy.yml`. In GitHub, open **Settings → Pages → Build and deployment → Source** and select **GitHub Actions** (not Deploy from a branch). Push to `main` to build the Vite app and deploy the generated `dist/` folder.
+
+For Cloudflare Pages or Netlify, configure the build command as `npm run build` and the output directory as `dist`.
+
+## Deployment checklist
+
+1. Confirm the public resume and links are current.
+2. Run `npm run build` and `npm run lint`.
+3. Commit and push to `main`.
+4. Confirm the hosting provider builds the `dist` directory successfully.
+5. Test the published URL on mobile and desktop.
