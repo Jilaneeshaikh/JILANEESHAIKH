@@ -32,15 +32,15 @@ export const certifications: Certification[] = [
   },
   {
     name: 'Microsoft Applied Agentic AI: Systems Design & Impact',
-    issuer: 'Microsoft',
+    issuer: 'Microsoft– Simplilearn',
     description:
       'Applied learning in Agentic AI, intelligent agent architectures, system design, AI workflows and the practical business impact of AI-powered systems.'
   },
   {
-    name: 'Microsoft Applied Agentic AI',
-    issuer: 'Microsoft',
+    name: 'MERN Full Stack Web Development',
+    issuer: 'Microsoft– Simplilearn',
     description:
-      'Applied training in Agentic AI, intelligent systems, autonomous agents and AI-driven workflows.'
+      'Professional training in full stack web development, covering front-end technologies such as HTML, CSS, JavaScript and React, back-end development, REST APIs, database management, server-side programming, Git and GitHub, and application deployment. Focused on building responsive, scalable and user-friendly web applications.'
   },
   {
     name: 'Microsoft AI Engineer Program',
