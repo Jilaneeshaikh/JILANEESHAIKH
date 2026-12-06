@@ -107,17 +107,87 @@ export const academicWork = [
 ];
 
 export const skills = {
-  'AI & Machine Learning': ['Python', 'Machine Learning', 'Deep Learning', 'Generative AI', 'LLM Applications', 'RAG', 'TensorFlow', 'PyTorch'],
-  'Development': ['React', 'TypeScript', 'JavaScript', 'Node.js', 'Express', 'REST APIs', 'HTML', 'CSS'],
-  'Data & Analytics': ['Pandas', 'NumPy', 'SQL', 'Power BI', 'Data Visualization', 'Scikit-learn'],
-  'Tools & Infrastructure': ['Git', 'GitHub', 'Ollama', 'ChromaDB', 'LangGraph', 'Playwright', 'Cloudflare', 'Netlify'],
+  'Generative AI & Agentic AI': [
+    'Generative AI',
+    'Agentic AI',
+    'Large Language Models (LLMs)',
+    'Retrieval-Augmented Generation (RAG)',
+    'AI Agents',
+    'LangChain',
+    'LangGraph',
+    'Prompt Engineering',
+    'MCP'
+  ],
+
+  'Machine Learning & Deep Learning': [
+    'Python',
+    'Machine Learning',
+    'Deep Learning',
+    'TensorFlow',
+    'PyTorch',
+    'Scikit-learn',
+    'CNN',
+    'Transfer Learning',
+    'Model Evaluation'
+  ],
+
+  'Data Science & Analytics': [
+    'Python',
+    'Pandas',
+    'NumPy',
+    'SQL',
+    'Power BI',
+    'Data Visualization',
+    'Exploratory Data Analysis',
+    'Statistical Analysis'
+  ],
+
+  'Software Development & Automation': [
+    'React',
+    'TypeScript',
+    'JavaScript',
+    'Node.js',
+    'REST APIs',
+    'Git',
+    'GitHub',
+    'Playwright',
+    'Workflow Automation'
+  ],
+
+  'Mechanical & Packaging Engineering': [
+    'Mechanical Engineering',
+    'Packaging Design & Development',
+    'Returnable Packaging',
+    'Automotive Packaging',
+    'CKD / SKD Packaging',
+    'Material Handling',
+    'Dunnage Design',
+    '3D CAD Modeling',
+    'Space Optimization',
+    'Creo',
+    'SolidWorks',
+    'CATIA',
+    'AutoCAD'
+  ],
+
+  'Tools & Infrastructure': [
+    'Ollama',
+    'ChromaDB',
+    'FAISS',
+    'Docker',
+    'Linux',
+    'Cloudflare',
+    'MLOps',
+    'VS Code'
+  ]
 };
 
 export const profile = {
   name: 'Jilanee Shaikh',
-  headline: 'Software, AI & Data Projects',
-  intro: 'I am an Engineering and AI professional with 8+ years of experience in mechanical engineering, packaging design and development, and industrial problem-solving.
-    I combine my engineering background with emerging technologies in Artificial Intelligence, Machine Learning, Generative AI, Agentic AI, Data Analytics and Software Development to build practical, data-driven solutions. My portfolio showcases hands-on projects, technical experiments, automation solutions and professional engineering work that demonstrate my continuous learning and ability to solve real-world problems.',
+  headline: 'Engineering, AI & Data Projects',
+
+  intro: 'I am an Engineering and AI professional with 9+ years of experience in mechanical engineering, packaging design and development, and industrial problem-solving. I combine my engineering background with Artificial Intelligence, Machine Learning, Generative AI, Agentic AI, Data Analytics and Software Development to build practical, data-driven solutions. My portfolio showcases hands-on projects, technical experiments, automation solutions and professional engineering work.',
+
   email: 'jilanee@yahoo.com',
   github: 'https://github.com/Jilaneeshaikh',
   linkedin: 'https://www.linkedin.com/in/jilanee-shaikh-56907117b',
