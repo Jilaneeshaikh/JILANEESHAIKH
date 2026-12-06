@@ -16,7 +16,7 @@ export type EducationEntry = {
   details?: string;
 };
 
-// PROFESSIONAL EXPERIENCE
+// PROFESSIONAL EXPERIENCE & INTERNSHIPS
 export const experienceEntries: ExperienceEntry[] = [
   {
     role: 'Senior Design Engineer – Material Handling',
@@ -26,6 +26,24 @@ export const experienceEntries: ExperienceEntry[] = [
     endDate: 'Present',
     description:
       'Working on material handling and engineering design solutions for John Deere projects. Responsibilities include 3D modeling, assemblies, engineering detailing, design validation and developing solutions aligned with customer requirements, safety and quality standards. Using PTC Creo, Power BI and Python automation to support engineering activities.'
+  },
+  {
+    role: 'Data Science Intern',
+    organization: 'InLighnX Global Pvt. Ltd. (InLighn Tech)',
+    location: 'Pune, Maharashtra, India · Remote',
+    startDate: 'May 2025',
+    endDate: 'Nov 2025',
+    description:
+      'Completed a 7-month Data Science internship focused on practical data science concepts, Python programming, data analysis and working with data-driven problem-solving approaches. Gained exposure to Python and Microsoft Power BI.'
+  },
+  {
+    role: 'Data Analyst Intern',
+    organization: 'Elevate Labs',
+    location: 'Pune, Maharashtra, India · Remote',
+    startDate: 'Jun 2025',
+    endDate: 'Jul 2025',
+    description:
+      'Completed a Data Analytics internship focused on data analysis, analytical problem-solving and developing practical skills in working with data. Strengthened understanding of data-driven insights and analytical workflows.'
   },
   {
     role: 'Senior Packaging Design & Development Engineer',
