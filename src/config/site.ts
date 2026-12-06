@@ -1,9 +1,9 @@
 export const siteConfig = {
   name: 'Jilanee Shaikh',
-  initials: 'JS',
+  initials: 'Jilanee',
   email: 'jilanee@yahoo.com',
-  phone: '', // Add your phone number when ready, e.g. '+91XXXXXXXXXX'
-  whatsapp: '', // Add digits with country code, no + or spaces, e.g. '91XXXXXXXXXX'
+  phone: '+918208762904', // Add your phone number when ready, e.g. '+91XXXXXXXXXX'
+  whatsapp: '+918208762904', // Add digits with country code, no + or spaces, e.g. '91XXXXXXXXXX'
   profileImage: '/assets/profile.jpg', // Add your photo at public/assets/profile.jpg
   resume: '/resume.pdf', // Add your PDF at public/resume.pdf
   social: {
