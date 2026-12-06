@@ -1,5 +1,78 @@
-// Add verified roles and education entries here. Empty arrays keep future sections unpublished.
-export type ExperienceEntry = { role:string; organization:string; location?:string; startDate:string; endDate:string; description:string };
-export type EducationEntry = { qualification:string; institution:string; startDate:string; endDate:string; details?:string };
-export const experienceEntries: ExperienceEntry[] = [];
-export const educationEntries: EducationEntry[] = [];
+
+export type ExperienceEntry = {
+  role: string;
+  organization: string;
+  location?: string;
+  startDate: string;
+  endDate: string;
+  description: string;
+};
+
+export type EducationEntry = {
+  qualification: string;
+  institution: string;
+  startDate: string;
+  endDate: string;
+  details?: string;
+};
+
+// PROFESSIONAL EXPERIENCE
+export const experienceEntries: ExperienceEntry[] = [
+  {
+    role: 'Senior Design Engineer – Material Handling',
+    organization: 'Cyient',
+    location: 'Pune, India',
+    startDate: 'Jan 2026',
+    endDate: 'Present',
+    description:
+      'Working on material handling and engineering design solutions for John Deere projects. Responsibilities include 3D modeling, assemblies, engineering detailing, design validation and developing solutions aligned with customer requirements, safety and quality standards. Using PTC Creo, Power BI and Python automation to support engineering activities.'
+  },
+  {
+    role: 'Senior Packaging Design & Development Engineer',
+    organization: 'IPSCOM Returnable',
+    location: 'Pune, India',
+    startDate: 'Apr 2024',
+    endDate: 'Jan 2026',
+    description:
+      'Led automotive and industrial returnable packaging design and development projects. Worked on packaging optimization, component protection, material handling solutions, customer coordination and mentoring design team members.'
+  },
+  {
+    role: 'Packaging Design Engineer',
+    organization: 'IPSCOM Returnable',
+    location: 'Pune, India',
+    startDate: 'May 2022',
+    endDate: 'Mar 2024',
+    description:
+      'Designed and developed returnable and disposable packaging solutions for automotive OEMs and industrial customers. Worked on packaging concepts, 3D CAD modeling, dunnage design, technical documentation and engineering project execution.'
+  },
+  {
+    role: 'Packaging Design & Production Engineer',
+    organization: 'CKDPack',
+    location: 'India',
+    startDate: 'Aug 2018',
+    endDate: 'May 2022',
+    description:
+      'Gained hands-on experience in automotive component packaging, production operations and packaging design. Worked on GMI body shop dunnage, component packaging solutions, production coordination and packaging development.'
+  },
+  {
+    role: 'Quality Engineer',
+    organization: 'Magna',
+    location: 'India',
+    startDate: 'Mar 2018',
+    endDate: 'Apr 2018',
+    description:
+      'Performed quality inspection activities for automotive components, including CCB, subframes, chassis, brackets and floor assemblies. Supported component quality verification and inspection processes.'
+  }
+];
+
+// EDUCATION
+export const educationEntries: EducationEntry[] = [
+  {
+    qualification: 'Bachelor of Engineering – Mechanical Engineering',
+    institution: 'Savitribai Phule Pune University (SPPU)',
+    startDate: '2018',
+    endDate: '2018',
+    details:
+      'Undergraduate engineering degree with a foundation in mechanical engineering, manufacturing, design and engineering principles.'
+  }
+];
