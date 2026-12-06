@@ -67,28 +67,28 @@ export const experienceEntries: ExperienceEntry[] = [
 
 // EDUCATION
 export const educationEntries: EducationEntry[] = [
-{
-  qualification: 'Master of Business Administration (MBA)',
-  institution: 'Symbiosis School for Online and Digital Learning (SSODL)',
-  startDate: '2026',
-  endDate: 'Pursuing',
-  details:
-    'Currently pursuing an MBA, developing knowledge in business strategy, finance, marketing, operations and management. Focusing on strengthening business acumen, strategic decision-making, leadership and the ability to connect technology with business objectives.'
-}
-{
-  qualification: 'Post Graduate Program in Generative AI and Machine Learning',
-  institution: 'Simplilearn in collaboration with IIT Guwahati',
-  startDate: '2025',
-  endDate: '2026',
-  details:
-    'Completed advanced training in Machine Learning, Deep Learning, Generative AI, Large Language Models (LLMs) and practical AI applications, with a focus on developing intelligent, real-world solutions.'
-}
+  {
+    qualification: 'Master of Business Administration (MBA)',
+    institution: 'Symbiosis School for Online and Digital Learning (SSODL)',
+    startDate: '2026',
+    endDate: 'Pursuing',
+    details:
+      'Currently pursuing an MBA, developing knowledge in business strategy, finance, marketing, operations and management. Focusing on strategic decision-making, leadership, business acumen and connecting technology with business objectives.'
+  },
+  {
+    qualification: 'Post Graduate Program in Generative AI and Machine Learning',
+    institution: 'Simplilearn in collaboration with IIT Guwahati',
+    startDate: '2025',
+    endDate: '2026',
+    details:
+      'Completed advanced training in Machine Learning, Deep Learning, Generative AI, Large Language Models (LLMs) and practical AI applications, with a focus on developing intelligent, real-world solutions.'
+  },
   {
     qualification: 'Bachelor of Engineering – Mechanical Engineering',
     institution: 'Savitribai Phule Pune University (SPPU)',
-    startDate: '2018',
+    startDate: '2014',
     endDate: '2018',
     details:
-      'Undergraduate engineering degree with a foundation in mechanical engineering, manufacturing, design and engineering principles.'
+      'Completed a Bachelor of Engineering in Mechanical Engineering, building a strong foundation in mechanical design, manufacturing, engineering principles and problem-solving.'
   }
 ];
