@@ -8,40 +8,91 @@ export type Certification = {
 };
 
 export const certifications: Certification[] = [
+  // ARTIFICIAL INTELLIGENCE & GENERATIVE AI
+  {
+    name: 'IBM RAG and Agentic AI',
+    issuer: 'IBM Skills Network – Coursera',
+    date: 'Nov 2026',
+    description:
+      'Professional certificate covering advanced Retrieval-Augmented Generation (RAG), Agentic AI, LangChain, LangGraph, CrewAI, AutoGen, MCP, multimodal AI and autonomous multi-agent systems.'
+  },
+  {
+    name: 'IBM AI Engineering',
+    issuer: 'IBM Skills Network – Coursera',
+    date: 'Nov 2026',
+    description:
+      'Professional certificate covering Machine Learning, Deep Learning, neural networks, PyTorch, TensorFlow, NLP, Transformers, Large Language Models and RAG applications.'
+  },
   {
     name: 'Professional Certificate Program in Generative AI and Machine Learning',
-    issuer: 'IIT Guwahati',
+    issuer: 'IIT Guwahati – Simplilearn',
+    date: '2026',
     description:
-      'Professional program covering Generative AI, Machine Learning and practical applications of modern AI technologies.'
+      'Completed postgraduate-level professional training in Machine Learning, Deep Learning, Generative AI, Large Language Models (LLMs) and practical AI applications.'
+  },
+  {
+    name: 'Microsoft Applied Agentic AI: Systems Design & Impact',
+    issuer: 'Microsoft',
+    description:
+      'Applied learning in Agentic AI, intelligent agent architectures, system design, AI workflows and the practical business impact of AI-powered systems.'
   },
   {
     name: 'Microsoft Applied Agentic AI',
     issuer: 'Microsoft',
     description:
-      'Applied learning in Agentic AI, intelligent systems, AI agents and AI-driven workflows.'
+      'Applied training in Agentic AI, intelligent systems, autonomous agents and AI-driven workflows.'
   },
   {
     name: 'Microsoft AI Engineer Program',
-    issuer: 'Microsoft',
+    issuer: 'Microsoft / Simplilearn',
     description:
-      'Professional learning focused on AI engineering concepts, tools and practical AI applications.'
+      'Professional learning focused on AI engineering, machine learning concepts, AI tools and practical intelligent application development.'
   },
+
+  // MACHINE LEARNING & MLOPS
+  {
+    name: 'MLOps | Machine Learning Operations',
+    issuer: 'Duke University – Coursera',
+    date: 'Nov 2026',
+    description:
+      'Specialization covering Python, MLOps principles, ML pipelines, AWS SageMaker, Azure ML, MLflow, Hugging Face, model deployment and production machine learning operations.'
+  },
+
+  // CLOUD & TECHNOLOGY
+  {
+    name: 'Cloud Architect Masters Program',
+    issuer: 'Simplilearn',
+    description:
+      'Professional training in cloud architecture, cloud computing concepts, infrastructure, cloud services and enterprise cloud solutions.'
+  },
+
+  // DATA SCIENCE & BUSINESS ANALYTICS
   {
     name: 'Data Science',
     issuer: 'Simplilearn',
     description:
-      'Learning in data science, Python programming, data analysis, machine learning and statistical techniques.'
+      'Training in Data Science, Python programming, data analysis, machine learning, statistics and data-driven problem-solving.'
   },
   {
     name: 'Business Analyst',
     issuer: 'Simplilearn',
     description:
-      'Training in business analysis, requirements gathering, analytical techniques and data-driven decision-making.'
+      'Professional training in business analysis, requirements gathering, analytical techniques, business processes and data-driven decision-making.'
   },
+
+  // PROJECT & BUSINESS MANAGEMENT
+  {
+    name: 'Digital Project Manager',
+    issuer: 'Simplilearn',
+    description:
+      'Professional training in project planning, execution, stakeholder management, project coordination, risk management and digital project delivery.'
+  },
+
+  // QUALITY & PROCESS EXCELLENCE
   {
     name: 'Lean Six Sigma Expert',
     issuer: 'Simplilearn',
     description:
-      'Professional learning in process improvement, quality management, problem-solving and operational excellence.'
+      'Professional learning in Lean Six Sigma methodologies, process improvement, quality management, root cause analysis, waste reduction and operational excellence.'
   }
 ];
