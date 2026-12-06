@@ -1,4 +1,12 @@
 
+export type Certification = {
+  name: string;
+  issuer: string;
+  date?: string;
+  credentialUrl?: string;
+  description?: string;
+};
+
 export const certifications: Certification[] = [
   {
     name: 'Professional Certificate Program in Generative AI and Machine Learning',
@@ -37,4 +45,3 @@ export const certifications: Certification[] = [
       'Professional learning in process improvement, quality management, problem-solving and operational excellence.'
   }
 ];
-
