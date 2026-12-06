@@ -3,7 +3,7 @@ export const profileData = {
   name: profile.name,
   headline: profile.headline,
   summary: profile.intro,
-  focus: ['Applied AI', 'Machine Learning', 'Data Analytics', 'Full-stack Development', 'Workflow Automation'],
+  focus: ['Gen AI','Applied AI', 'Machine Learning', 'Data Analytics', 'Workflow Automation','Packaging Engineer'],
   // Add biography paragraphs here when ready. Keep factual details in your own words.
   biography: [] as string[],
 };
