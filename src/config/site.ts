@@ -4,7 +4,7 @@ export const siteConfig = {
   email: 'jilanee@yahoo.com',
   phone: '+918208762904', // Add your phone number when ready, e.g. '+91XXXXXXXXXX'
   whatsapp: '+918208762904', // Add digits with country code, no + or spaces, e.g. '91XXXXXXXXXX'
-  profileImage: '/assets/profile.jpg', // Add your photo at public/assets/profile.jpg
+  profileImage: '/assets/profile.png', // Add your photo at public/assets/profile.jpg
   resume: '/resume.pdf', // Add your PDF at public/resume.pdf
   social: {
     github: 'https://github.com/Jilaneeshaikh',
