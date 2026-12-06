@@ -117,10 +117,7 @@ export const profile = {
   name: 'Jilanee Shaikh',
   headline: 'Software, AI & Data Projects',
   intro: 'I am an Engineering and AI professional with 8+ years of experience in mechanical engineering, packaging design and development, and industrial problem-solving.
-
-I combine my engineering background with emerging technologies in Artificial Intelligence, Machine Learning, Generative AI, Agentic AI, Data Analytics and Software Development to build practical, data-driven solutions.
-
-My portfolio showcases hands-on projects, technical experiments, automation solutions and professional engineering work that demonstrate my continuous learning and ability to solve real-world problems.',
+    I combine my engineering background with emerging technologies in Artificial Intelligence, Machine Learning, Generative AI, Agentic AI, Data Analytics and Software Development to build practical, data-driven solutions. My portfolio showcases hands-on projects, technical experiments, automation solutions and professional engineering work that demonstrate my continuous learning and ability to solve real-world problems.',
   email: 'jilanee@yahoo.com',
   github: 'https://github.com/Jilaneeshaikh',
   linkedin: 'https://www.linkedin.com/in/jilanee-shaikh-56907117b',
